@@ -1,5 +1,5 @@
 # 💫 Hi 👋, I'm Pravin Pawar
-**A passionate for AI || DATA SCIENTIST ||   from India**
+**A passionate for AI || Data Scientist ||   from India**
 
 Email  👉 ✉️ **pravinppawar883@gmail.com**
 # 💻 Tech Stack:
